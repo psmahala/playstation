@@ -1,0 +1,676 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#070709" />
+  <title>PS Mahala | صالة بلايستيشن — GTA 6 و FIFA و EA Sports</title>
+  <meta
+    name="description"
+    content="PS Mahala Entertainment Center — صالة بلايستيشن الجيل الجديد: GTA 6 و FIFA و EA Sports FC والمزيد. 60 جنيه/ساعة (2 م – 8 م) و 100 جنيه/ساعة (8 م – 2 ص) من 1 إلى 4 لاعبين."
+  />
+  <link rel="icon" type="image/png" href="assets/logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;600;700;800;900&family=Changa:wght@600;700;800&family=Orbitron:wght@700;800;900&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Animated Gaming Motion Background -->
+  <canvas id="gamingBgCanvas" class="gaming-motion-canvas" aria-hidden="true"></canvas>
+  <div class="cyber-bg" aria-hidden="true"></div>
+
+  <!-- Header / Navigation -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="الرئيسية PS Mahala">
+        <img src="assets/logo.png" alt="شعار PS Mahala" class="brand-logo" />
+        <div class="brand-text">
+          <span class="brand-name">PS MAHALA</span>
+          <span class="brand-sub">ENTERTAINMENT CENTER</span>
+        </div>
+      </a>
+
+      <div class="live-status-pill" id="liveStatusPill" aria-live="polite">
+        <span class="status-dot"></span>
+        <span class="status-text" id="liveStatusText">جاري فحص المواعيد...</span>
+      </div>
+
+      <nav class="desktop-nav" aria-label="القائمة الرئيسية">
+        <a href="#games">الألعاب</a>
+        <a href="#pricing">الأسعار</a>
+        <a href="#stations">الصالة</a>
+        <a href="#book" class="btn btn-primary btn-sm">احجز الآن</a>
+      </nav>
+
+      <button
+        class="menu-toggle"
+        id="menuToggle"
+        type="button"
+        aria-label="فتح قائمة التنقل"
+        aria-expanded="false"
+        aria-controls="mobileDrawer"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobileDrawer" hidden>
+      <nav aria-label="قائمة الموبايل">
+        <a href="#games" class="drawer-link">مكتبة الألعاب</a>
+        <a href="#pricing" class="drawer-link">الأسعار بالساعة</a>
+        <a href="#stations" class="drawer-link">تجهيزات الصالة</a>
+        <a href="#book" class="drawer-link drawer-cta">احجز جهازك الآن</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-media" aria-hidden="true">
+        <img src="assets/hero-lounge.jpg" alt="" class="hero-bg-img" />
+        <div class="hero-overlay"></div>
+      </div>
+
+      <!-- Floating PlayStation Symbols -->
+      <div class="ps-symbols" aria-hidden="true">
+        <span class="sym sym-tri">△</span>
+        <span class="sym sym-cir">○</span>
+        <span class="sym sym-x">×</span>
+        <span class="sym sym-sq">□</span>
+      </div>
+
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="eyebrow-badge">
+            <span class="pulse-dot"></span>
+            صالة PS5 الجيل الجديد · من 1 إلى 4 لاعبين بنفس السعر
+          </div>
+
+          <h1 class="hero-title">
+            عيش تجربة اللعب <br />
+            <span class="text-glow">بلا حدود</span> في <br />
+            PS MAHALA
+          </h1>
+
+          <p class="hero-subtitle">
+            استمتع بأقوى ألعاب الجيل الجديد مثل <strong>GTA 6</strong> و <strong>FIFA / EA Sports FC</strong> و UFC و Call of Duty بدقة 4K.
+            الجلسة تسع <strong>من 1 إلى 4 أشخاص</strong> بنفس سعر الساعة بدون أي رسوم إضافية على اللاعبين.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#book" class="btn btn-primary btn-lg">
+              <span>احجز جهازك الآن</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M19 12H5"></path>
+                <path d="m12 19-7-7 7-7"></path>
+              </svg>
+            </a>
+            <a href="#games" class="btn btn-outline btn-lg">تصفح الألعاب</a>
+          </div>
+
+          <div class="hero-hud-stats">
+            <div class="hud-stat">
+              <span class="hud-val">60 <small>جنيه</small></span>
+              <span class="hud-label">للساعة · 2 ظهراً – 8 مساءً</span>
+            </div>
+            <div class="hud-divider"></div>
+            <div class="hud-stat">
+              <span class="hud-val">100 <small>جنيه</small></span>
+              <span class="hud-label">للساعة · 8 مساءً – 2 صباحاً</span>
+            </div>
+            <div class="hud-divider"></div>
+            <div class="hud-stat">
+              <span class="hud-val">1 – 4</span>
+              <span class="hud-label">أشخاص في الجلسة</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Right: Live Lounge HUD Card -->
+        <aside class="hero-card" aria-label="بطاقة الحالة المباشرة PS Mahala">
+          <div class="hero-card-top">
+            <img src="assets/logo.png" alt="شعار PS Mahala" class="card-emblem" />
+            <div>
+              <span class="card-tag">حالة الصالة الآن</span>
+              <h2 class="card-heading">تذكرة PS Mahala</h2>
+            </div>
+          </div>
+
+          <div class="rate-meter">
+            <div class="rate-row">
+              <span>الفترة الحالية</span>
+              <strong id="hudCurrentWindow">2:00 م – 8:00 م</strong>
+            </div>
+            <div class="rate-row highlight-row">
+              <span>سعر الساعة (1–4 لاعبين)</span>
+              <strong id="hudCurrentRate">60 جنيه / ساعة</strong>
+            </div>
+            <div class="rate-row">
+              <span>لو 4 أصحاب مع بعض</span>
+              <strong id="hudPerPerson">15 جنيه / للفرد</strong>
+            </div>
+          </div>
+
+          <div class="featured-mini-list">
+            <span class="mini-label">الأكثر طلباً الآن</span>
+            <div class="mini-pills">
+              <span class="mini-pill hot">GTA VI</span>
+              <span class="mini-pill">EA Sports FC</span>
+              <span class="mini-pill">FIFA</span>
+              <span class="mini-pill">COD Black Ops</span>
+              <span class="mini-pill">Tekken 8</span>
+            </div>
+          </div>
+
+          <a href="#book" class="btn btn-primary btn-block">احسب التكلفة واحجز ←</a>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Featured Headliners + Full Game Library -->
+    <section class="section" id="games">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">مكتبة متكاملة</span>
+          <h2 class="section-title">أقوى <span class="accent">الألعاب المتوفرة</span></h2>
+          <p class="section-desc">
+            كل جهاز مجهز بأحدث وأشهر الألعاب. تقدر تغير اللعبة في أي وقت خلال ساعتك بدون أي تكلفة إضافية.
+          </p>
+        </div>
+
+        <!-- Flagship 2-up Showcase -->
+        <div class="flagship-grid">
+          <article class="flagship-card">
+            <div class="flagship-media">
+              <img src="assets/game-gta6.jpg" alt="GTA 6" loading="lazy" />
+              <div class="flagship-badges">
+                <span class="badge badge-crimson">الأكثر انتظاراً</span>
+                <span class="badge badge-dark">4K · 60FPS</span>
+              </div>
+            </div>
+            <div class="flagship-body">
+              <div class="flagship-meta">أكشن · عالم مفتوح · 1–2 لاعب</div>
+              <h3>Grand Theft Auto VI (GTA 6)</h3>
+              <p>
+                انطلق في شوارع Vice City بأعلى جودة 4K HDR على أجهزة PS5 مع أذرع DualSense التفاعلية.
+              </p>
+              <a href="#book" class="flagship-link" data-preselect-game="GTA 6">احجز جلسة GTA 6 ←</a>
+            </div>
+          </article>
+
+          <article class="flagship-card">
+            <div class="flagship-media">
+              <img src="assets/game-fc.jpg" alt="EA Sports FC و FIFA" loading="lazy" />
+              <div class="flagship-badges">
+                <span class="badge badge-crimson">مفضلة الشلة</span>
+                <span class="badge badge-dark">1–4 لاعبين</span>
+              </div>
+            </div>
+            <div class="flagship-body">
+              <div class="flagship-meta">EA SPORTS · كرة قدم · 1–4 لاعبين</div>
+              <h3>FIFA &amp; EA Sports FC</h3>
+              <p>
+                تحديات 1 ضد 1 أو 2 ضد 2 مع صحابك. 4 أذرع تحكم جاهزة لأقوى بطولات كرة القدم.
+              </p>
+              <a href="#book" class="flagship-link" data-preselect-game="EA Sports FC / FIFA">احجز جلسة FIFA / FC ←</a>
+            </div>
+          </article>
+        </div>
+
+        <!-- Interactive Game Filter & Search -->
+        <div class="library-controls">
+          <div class="filter-tabs" role="tablist" aria-label="تصفية الألعاب حسب التصنيف">
+            <button class="filter-tab active" type="button" data-filter="all" role="tab" aria-selected="true">كل الألعاب</button>
+            <button class="filter-tab" type="button" data-filter="sports" role="tab" aria-selected="false">EA Sports و FIFA</button>
+            <button class="filter-tab" type="button" data-filter="action" role="tab" aria-selected="false">أكشن وعالم مفتوح</button>
+            <button class="filter-tab" type="button" data-filter="fighting" role="tab" aria-selected="false">قتال</button>
+            <button class="filter-tab" type="button" data-filter="coop" role="tab" aria-selected="false">شوتر وتعاوني</button>
+          </div>
+
+          <div class="search-box">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"></circle>
+              <path d="m21 21-4.3-4.3"></path>
+            </svg>
+            <input
+              type="search"
+              id="gameSearch"
+              placeholder="ابحث عن GTA أو FIFA أو UFC..."
+              aria-label="ابحث في الألعاب"
+            />
+          </div>
+        </div>
+
+        <!-- Game Cards Grid -->
+        <div class="games-grid" id="gamesGrid">
+          <article class="game-card" data-category="action" data-title="gta 6 grand theft auto vi جي تي اي">
+            <div class="game-art art-gta"><span>GTA VI</span></div>
+            <div class="game-info">
+              <div class="game-top">
+                <span class="game-genre">عالم مفتوح</span>
+                <span class="players-tag">1–2 لاعب</span>
+              </div>
+              <h4>GTA 6</h4>
+              <p>مغامرات Vice City بأحدث جرافيك.</p>
+            </div>
+          </article>
+
+          <article class="game-card" data-category="sports" data-title="ea sports fc 26 fifa فيفا كرة قدم">
+            <div class="game-art art-fc"><span>EA FC</span></div>
+            <div class="game-info">
+              <div class="game-top">
+                <span class="game-genre">EA Sports</span>
+                <span class="players-tag">1–4 لاعبين</span>
+              </div>
+              <h4>EA Sports FC / FIFA</h4>
+              <p>مواجهات 2 ضد 2 وبطولات الشلة.</p>
+            </div>
+          </article>
+
+          <article class="game-card" data-category="sports fighting" data-title="ea sports ufc 5 مصارعة">
+            <div class="game-art art-ufc"><span>UFC 5</span></div>
+            <div class="game-info">
+              <div class="game-top">
+                <span class="game-genre">EA Sports</span>
+                <span class="players-tag">1–2 لاعب</span>
+              </div>
+              <h4>EA Sports UFC 5</h4>
+              <p>نزالات القفص والضربات القاضية.</p>
+            </div>
+          </article>
+
+          <article class="game-card" data-category="sports" data-title="nba 2k سلة">
+            <div class="game-art art-nba"><span>NBA 2K</span></div>
+            <div class="game-info">
+              <div class="game-top">
+                <span class="game-genre">رياضة</span>
+                <span class="players-tag">1–4 لاعبين</span>
+              </div>
+              <h4>NBA 2K</h4>
+              <p>مباريات كرة سلة حماسية 2 ضد 2.</p>
+            </div>
+          </article>
+
+          <article class="game-card" data-category="coop" data-title="call of duty black ops 6 cod كود">
+            <div class="game-art art-cod"><span>COD BO6</span></div>
+            <div class="game-info">
+              <div class="game-top">
+                <span class="game-genre">تصويب FPS</span>
+                <span class="players-tag">1–4 لاعبين</span>
+              </div>
+              <h4>Call of Duty: Black Ops</h4>
+              <p>لعب جماعي بشاشة مقسمة وزومبي.</p>
+            </div>
+          </article>
+
+          <article class="game-card" data-category="fighting" data-title="mortal kombat 1 mk1 مورتال كومبات">
+            <div class="game-art art-mk"><span>MK 1</span></div>
+            <div class="game-info">
+              <div class="game-top">
+                <span class="game-genre">قتال</span>
+                <span class="players-tag">1–2 لاعب</span>
+              </div>
+              <h4>Mortal Kombat 1</h4>
+              <p>تحديات قتالية وحركات نهائية أسطورية.</p>
+            </div>
+          </article>
+
+          <article class="game-card" data-category="fighting" data-title="tekken 8 تيكن">
+            <div class="game-art art-tekken"><span>TEKKEN 8</span></div>
+            <div class="game-info">
+              <div class="game-top">
+                <span class="game-genre">قتال</span>
+                <span class="players-tag">1–2 لاعب</span>
+              </div>
+              <h4>Tekken 8</h4>
+              <p>سرعة 60 إطار وكومبوهات حماسية.</p>
+            </div>
+          </article>
+
+          <article class="game-card" data-category="action" data-title="marvel spider-man 2 سبايدر مان">
+            <div class="game-art art-spidey"><span>SPIDER-MAN 2</span></div>
+            <div class="game-info">
+              <div class="game-top">
+                <span class="game-genre">أكشن</span>
+                <span class="players-tag">1 لاعب</span>
+              </div>
+              <h4>Marvel's Spider-Man 2</h4>
+              <p>تأرجح في نيويورك بسرعة تحميل فورية.</p>
+            </div>
+          </article>
+
+          <article class="game-card" data-category="sports" data-title="gran turismo 7 gt7 سيارات سباق f1">
+            <div class="game-art art-gt7"><span>GT7 / F1</span></div>
+            <div class="game-info">
+              <div class="game-top">
+                <span class="game-genre">سباقات</span>
+                <span class="players-tag">1–2 لاعب</span>
+              </div>
+              <h4>Gran Turismo 7 &amp; F1</h4>
+              <p>سباقات حلبات وتحدي السرعة.</p>
+            </div>
+          </article>
+
+          <article class="game-card" data-category="coop" data-title="rocket league it takes two روكيت ليج">
+            <div class="game-art art-coop"><span>CO-OP</span></div>
+            <div class="game-info">
+              <div class="game-top">
+                <span class="game-genre">تعاوني</span>
+                <span class="players-tag">2–4 لاعبين</span>
+              </div>
+              <h4>Rocket League &amp; It Takes Two</h4>
+              <p>متعة اللعب الجماعي لـ 4 أصدقاء.</p>
+            </div>
+          </article>
+        </div>
+
+        <p class="no-games-msg" id="noGamesMsg" hidden>لا توجد ألعاب مطابقة لبحثك — جرب كلمة أخرى أو اسأل الكابتن في الصالة!</p>
+      </div>
+    </section>
+
+    <!-- Pricing & Hours Section -->
+    <section class="section section-alt" id="pricing">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">أسعار واضحة · بالجنيه المصري</span>
+          <h2 class="section-title">باقات <span class="accent">الأسعار بالساعة</span></h2>
+          <p class="section-desc">
+            الاشتراك الواحد يكفي <strong>من 1 إلى 4 أشخاص</strong> على نفس الجهاز مع فتح كل الألعاب.
+          </p>
+        </div>
+
+        <div class="pricing-grid">
+          <!-- Day Session Card -->
+          <article class="price-card">
+            <div class="price-badge">الفترة النهارية</div>
+            <h3 class="price-title">ساعات التوفير</h3>
+            <p class="price-hours">من 2:00 ظهراً حتى 8:00 مساءً</p>
+
+            <div class="price-amount">
+              <span class="number">60</span>
+              <span class="currency">جنيه</span>
+              <span class="unit">/ ساعة</span>
+            </div>
+
+            <div class="squad-note">
+              <strong>تشمل من 1 إلى 4 لاعبين</strong>
+              <span>يعني لو 4 أصحاب: الفرد بـ 15 جنيه فقط في الساعة!</span>
+            </div>
+
+            <ul class="price-features">
+              <li>✓ كل الألعاب مفتوحة (GTA 6، FIFA، EA Sports)</li>
+              <li>✓ حتى 4 أذرع DualSense شاملة في السعر</li>
+              <li>✓ شاشات 4K 120Hz بأعلى وضوح</li>
+              <li>✓ إنترنت فايبر فائق السرعة وجلسات مريحة</li>
+            </ul>
+
+            <a href="#book" class="btn btn-outline btn-block" data-preselect-time="14:00">احجز الفترة النهارية</a>
+          </article>
+
+          <!-- Prime Night Card -->
+          <article class="price-card featured-price">
+            <div class="price-badge hot">السهرة المسائية</div>
+            <h3 class="price-title">ساعات البرايم</h3>
+            <p class="price-hours">من 8:00 مساءً حتى 2:00 صباحاً</p>
+
+            <div class="price-amount">
+              <span class="number">100</span>
+              <span class="currency">جنيه</span>
+              <span class="unit">/ ساعة</span>
+            </div>
+
+            <div class="squad-note">
+              <strong>تشمل من 1 إلى 4 لاعبين</strong>
+              <span>يعني لو 4 أصحاب: الفرد بـ 25 جنيه فقط في الساعة!</span>
+            </div>
+
+            <ul class="price-features">
+              <li>✓ كل الألعاب مفتوحة (GTA 6، FIFA، EA Sports)</li>
+              <li>✓ حتى 4 أذرع DualSense شاملة في السعر</li>
+              <li>✓ أجواء سهرة البطولات والتحديات الليلية</li>
+              <li>✓ خدمة مستمرة ومشروبات حتى 2 صباحاً</li>
+            </ul>
+
+            <a href="#book" class="btn btn-primary btn-block" data-preselect-time="20:00">احجز سهرة البرايم</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Lounge & Station Features -->
+    <section class="section" id="stations">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">مصممة للجيمرز</span>
+          <h2 class="section-title">تجربة <span class="accent">PS MAHALA</span> الخاصة</h2>
+        </div>
+
+        <div class="features-grid">
+          <div class="feature-box">
+            <div class="feature-icon">🎮</div>
+            <h3>تتسع لـ 1 إلى 4 لاعبين</h3>
+            <p>العب لوحدك أو هات شلتك كلها (حتى 4 أفراد) على نفس الجهاز بنفس سعر الساعة الثابت.</p>
+          </div>
+          <div class="feature-box">
+            <div class="feature-icon">⚡</div>
+            <h3>شاشات 4K 120Hz</h3>
+            <p>استجابة فورية بدون أي تأخير وجودة ألوان خرافية لمباريات فيفا وأكشن GTA 6.</p>
+          </div>
+          <div class="feature-box">
+            <div class="feature-icon">🏆</div>
+            <h3>بطولات أسبوعية</h3>
+            <p>تحديات أسبوعية في EA Sports FC و Mortal Kombat بجوائز وساعات لعب مجانية.</p>
+          </div>
+          <div class="feature-box">
+            <div class="feature-icon">🥤</div>
+            <h3>مشروبات وجو مريح</h3>
+            <p>كنب مريح للجيمرز ومشروبات وسناكس تخليك مركز في اللعب من 2 ظهراً لـ 2 صباحاً.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Price Calculator & Booking Section -->
+    <section class="section section-alt" id="book">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">حاسبة السعر والحجز الفوري</span>
+          <h2 class="section-title">احجز <span class="accent">تذكرة اللعب</span></h2>
+          <p class="section-desc">
+            اختار وقت البداية وعدد الساعات وعدد اللاعبين (1–4)، والحاسبة هتقسم ساعات النهار (60 جنيه) وساعات السهرة (100 جنيه) تلقائياً.
+          </p>
+        </div>
+
+        <div class="booking-shell">
+          <form class="booking-form" id="bookingForm">
+            <div class="form-row two-col">
+              <div class="field">
+                <label for="startTime">وقت البداية (مفتوح 2 م – 2 ص)</label>
+                <select id="startTime" name="startTime">
+                  <option value="14">2:00 ظهراً (60 ج/س)</option>
+                  <option value="15">3:00 عصراً (60 ج/س)</option>
+                  <option value="16">4:00 عصراً (60 ج/س)</option>
+                  <option value="17">5:00 مساءً (60 ج/س)</option>
+                  <option value="18">6:00 مساءً (60 ج/س)</option>
+                  <option value="19">7:00 مساءً (60 ج/س)</option>
+                  <option value="20" selected>8:00 مساءً (100 ج/س)</option>
+                  <option value="21">9:00 مساءً (100 ج/س)</option>
+                  <option value="22">10:00 مساءً (100 ج/س)</option>
+                  <option value="23">11:00 مساءً (100 ج/س)</option>
+                  <option value="24">12:00 منتصف الليل (100 ج/س)</option>
+                  <option value="25">1:00 صباحاً (100 ج/س)</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="durationHours">عدد الساعات</label>
+                <select id="durationHours" name="durationHours">
+                  <option value="1">ساعة واحدة</option>
+                  <option value="2" selected>ساعتين</option>
+                  <option value="3">3 ساعات</option>
+                  <option value="4">4 ساعات</option>
+                  <option value="5">5 ساعات</option>
+                  <option value="6">6 ساعات</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="field">
+              <label>عدد اللاعبين (من 1 إلى 4 — نفس السعر)</label>
+              <div class="player-selector" role="radiogroup" aria-label="عدد اللاعبين">
+                <button type="button" class="player-btn" data-players="1">
+                  <span class="p-num">1</span>
+                  <span class="p-lbl">فردي</span>
+                </button>
+                <button type="button" class="player-btn active" data-players="2">
+                  <span class="p-num">2</span>
+                  <span class="p-lbl">ثنائي</span>
+                </button>
+                <button type="button" class="player-btn" data-players="3">
+                  <span class="p-num">3</span>
+                  <span class="p-lbl">ثلاثي</span>
+                </button>
+                <button type="button" class="player-btn" data-players="4">
+                  <span class="p-num">4</span>
+                  <span class="p-lbl">شلة كاملة</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="form-row two-col">
+              <div class="field">
+                <label for="gameChoice">اللعبة الأساسية</label>
+                <select id="gameChoice" name="gameChoice">
+                  <option value="GTA 6">GTA 6</option>
+                  <option value="EA Sports FC / FIFA" selected>EA Sports FC / FIFA</option>
+                  <option value="EA Sports UFC 5">EA Sports UFC 5</option>
+                  <option value="Call of Duty: Black Ops">Call of Duty: Black Ops</option>
+                  <option value="Mortal Kombat 1">Mortal Kombat 1</option>
+                  <option value="Tekken 8">Tekken 8</option>
+                  <option value="NBA 2K">NBA 2K</option>
+                  <option value="Spider-Man 2">Marvel's Spider-Man 2</option>
+                  <option value="Gran Turismo 7">Gran Turismo 7</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="playerName">الاسم / الجيمر تاج</label>
+                <input type="text" id="playerName" name="playerName" placeholder="مثال: معاذ" required />
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="playerPhone">رقم الموبايل (لتأكيد الحجز)</label>
+              <input type="tel" id="playerPhone" name="playerPhone" placeholder="مثال: 010 XXXX XXXX" required />
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-lg btn-block">إصدار تذكرة الحجز</button>
+          </form>
+
+          <!-- Live Breakdown Panel -->
+          <aside class="booking-summary" aria-live="polite">
+            <div class="summary-header">
+              <span class="summary-tag">الحسبة المباشرة</span>
+              <h3>تفاصيل الجلسة</h3>
+            </div>
+
+            <div class="summary-rows">
+              <div class="sum-row">
+                <span>وقت اللعب</span>
+                <strong id="sumTimeRange">8:00 م – 10:00 م</strong>
+              </div>
+              <div class="sum-row">
+                <span>عدد اللاعبين</span>
+                <strong id="sumPlayers">2 لاعبين (نفس السعر)</strong>
+              </div>
+              <div class="sum-row">
+                <span>ساعات النهار (60 ج/س)</span>
+                <strong id="sumDayHours">0 ساعة · 0 جنيه</strong>
+              </div>
+              <div class="sum-row">
+                <span>ساعات البرايم (100 ج/س)</span>
+                <strong id="sumPrimeHours">2 ساعة · 200 جنيه</strong>
+              </div>
+            </div>
+
+            <div class="summary-total-box">
+              <div>
+                <span class="total-label">إجمالي التكلفة</span>
+                <div class="total-price" id="sumTotal">200 <span>جنيه</span></div>
+              </div>
+              <div class="split-pill" id="sumSplit">100 جنيه / للفرد</div>
+            </div>
+
+            <p class="summary-note" id="sumNote">
+              يشمل حتى 4 أذرع تحكم ودخول كامل لألعاب GTA 6 و FIFA و EA Sports والمزيد.
+            </p>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/logo.png" alt="شعار PS Mahala" class="footer-logo" />
+        <div>
+          <strong>PS MAHALA</strong>
+          <p>صالة الترفيه والبلايستيشن · يومياً من 2:00 ظهراً – 2:00 صباحاً</p>
+        </div>
+      </div>
+
+      <div class="footer-rates">
+        <span>2 م – 8 م: <strong>60 جنيه/ساعة</strong></span>
+        <span>8 م – 2 ص: <strong>100 جنيه/ساعة</strong></span>
+        <span>السعة: <strong>1–4 لاعبين</strong></span>
+      </div>
+
+      <div class="footer-symbols" aria-hidden="true">△ ○ × □</div>
+    </div>
+  </footer>
+
+  <!-- Mobile Sticky Quick-Book Bar -->
+  <div class="mobile-sticky-bar">
+    <div class="sticky-rate">
+      <span id="mobileStickyRate">60 / 100 جنيه</span>
+      <small>1–4 لاعبين</small>
+    </div>
+    <a href="#book" class="btn btn-primary btn-sm">احجز جهازك</a>
+  </div>
+
+  <!-- Digital Gaming Pass Confirmation Modal -->
+  <div class="modal-backdrop" id="ticketModal" hidden role="dialog" aria-modal="true" aria-labelledby="ticketTitle">
+    <div class="ticket-card">
+      <button type="button" class="modal-close" id="closeModal" aria-label="إغلاق التذكرة">✕</button>
+      <div class="ticket-top">
+        <img src="assets/logo.png" alt="PS Mahala" class="ticket-logo" />
+        <div>
+          <span class="ticket-status">التذكرة جاهزة</span>
+          <h3 id="ticketTitle">تذكرة لعب PS MAHALA</h3>
+        </div>
+      </div>
+
+      <div class="ticket-code" id="ticketCode">#PSM-4092</div>
+
+      <div class="ticket-details" id="ticketDetails"></div>
+
+      <div class="ticket-actions">
+        <button type="button" class="btn btn-primary btn-block" id="copyTicketBtn">نسخ تفاصيل الحجز</button>
+        <button type="button" class="btn btn-outline btn-block" id="doneTicketBtn">تم</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
